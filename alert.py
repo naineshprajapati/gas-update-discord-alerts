@@ -43,7 +43,6 @@ def main():
 
     if feed.bozo and not feed.entries:
         raise RuntimeError(
-            f"RSS feed: {FEED_URL}"
             f"Unable to read RSS feed: {feed.bozo_exception}"
         )
 
